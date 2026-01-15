@@ -1,4 +1,4 @@
-# CYD Melting Clock - 18 Visual Modes
+# CYD Melting Clock - 17 Visual Modes
 
 A psychedelic clock for the ESP32-2432S028 (Cheap Yellow Display) with 18 unique visual modes.
 
@@ -107,11 +107,6 @@ A psychedelic clock for the ESP32-2432S028 (Cheap Yellow Display) with 18 unique
 - Misaligned positioning
 - Smooth intoxicated movement
 
-### 18. PARASITE (CRASHED - REMOVED)
-- Was supposed to have tendrils "eating" digits
-- Caused device crashes and boot loops
-- Removed from final version
-
 ## Time Setting
 1. Long press BOOT button (GPIO 0)
 2. Touch screen areas to adjust:
@@ -120,7 +115,7 @@ A psychedelic clock for the ESP32-2432S028 (Cheap Yellow Display) with 18 unique
    - Middle left: Minutes +
    - Middle right: Minutes -
    - Bottom: Exit and save
-
+   - NOTE: time must be set in 24h mode
 ## Features
 - 12/24 hour format toggle
 - Persistent mode selection
